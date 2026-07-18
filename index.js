@@ -6,7 +6,7 @@ const app = express();
 const PORT = process.env.PORT || 8080;
 const RESEND_API_KEY = process.env.RESEND_API_KEY;
 const ADVISOR_EMAIL = process.env.ADVISOR_EMAIL || 'thomas@addisonsa.com';
-const FROM_EMAIL = process.env.FROM_EMAIL || 'noreply@exitvault.addisonsa.com';
+const FROM_EMAIL = process.env.FROM_EMAIL || 'noreply@addisonsa.com';
 
 // Booking link used in emails. Update here if the calendar changes.
 const CALENDAR_URL = 'https://calendar.app.google/aEGL7BzgQApZxAh78';
